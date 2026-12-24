@@ -5,6 +5,10 @@ permalink: /publications/
 author_profile: true
 ---
 ## Preprints
+**Polyphase Looped Language Models**\
+Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun, Zekai Wang, Yingqiang Ge.\
+[[paper](https://arxiv.org/abs/2612.39608)]
+
 **Agent Harness Engineering: A Survey**\
 Junjie Li, Xi Xiao, Yunbei Zhang, Chen Liu, Lin Zhao, Xiaoying Liao, Yingrui Ji, Janet Wang, Jianyang Gu, Yingqiang Ge, Weijie Xu, Xi Fang, Xiang Xu, Tianchen Zhao, Youngeun Kim, Tianyang Wang, Jihun Hamm, Smita Krishnaswamy, Jun Huan, Chandan K. Reddy.\
 [[paper](https://openreview.net/forum?id=eONq7FdiHa)]
