@@ -63,6 +63,7 @@ Obtuve mi doctorado en [Rutgers University](https://www.rutgers.edu/) (2023, dir
 
 ## News
 * 2026-12-23 Our preprint "[Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608)" is available on arXiv.
+* 2026-10-02 Our preprint "[VERSE: Verified Self-Evolving Optimizer for Agent Harnesses](https://arxiv.org/abs/2610.02616)" is available on arXiv.
 * 2026-07-28 Launched [All We Need](https://allweneed.info/) — an AI, tech, and investment intelligence product that cross-validates signals across a broad set of original sources.
 * 2026-05-16 Our paper "SafeCRS: Personalized Safety Alignment for LLM-Based Conversational Recommender Systems" has been accepted by KDD 2026.
 * 2026-05-14 Our survey "[Agent Harness Engineering: A Survey](https://picrew.github.io/LLM-Harness/)" is available on OpenReview.
@@ -111,6 +112,7 @@ Obtuve mi doctorado en [Rutgers University](https://www.rutgers.edu/) (2023, dir
 
 ## 新闻动态
 * 2026-12-23 我们的预印本 "[Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608)" 已在 arXiv 上线。
+* 2026-10-02 我们的预印本 "[VERSE: Verified Self-Evolving Optimizer for Agent Harnesses](https://arxiv.org/abs/2610.02616)" 已在 arXiv 上线。
 * 2026-07-28 上线 [All We Need](https://allweneed.info/)——一个跨信源交叉验证 AI、科技与投资信号的情报产品。
 * 2026-05-16 论文 "SafeCRS: Personalized Safety Alignment for LLM-Based Conversational Recommender Systems" 被 KDD 2026 录用。
 * 2026-05-14 我们的综述 "[Agent Harness Engineering: A Survey](https://picrew.github.io/LLM-Harness/)" 已在 OpenReview 上线。
@@ -159,6 +161,7 @@ Obtuve mi doctorado en [Rutgers University](https://www.rutgers.edu/) (2023, dir
 
 ## ニュース
 * 2026-12-23 プレプリント "[Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608)" を arXiv で公開しました。
+* 2026-10-02 プレプリント "[VERSE: Verified Self-Evolving Optimizer for Agent Harnesses](https://arxiv.org/abs/2610.02616)" を arXiv で公開しました。
 * 2026-07-28 [All We Need](https://allweneed.info/) を公開しました。複数の情報源から AI・Tech・Investment シグナルをクロス検証するインテリジェンスプロダクトです。
 * 2026-05-16 論文 "SafeCRS: Personalized Safety Alignment for LLM-Based Conversational Recommender Systems" が KDD 2026 に採択。
 * 2026-05-14 サーベイ "[Agent Harness Engineering: A Survey](https://picrew.github.io/LLM-Harness/)" が OpenReview で公開。
@@ -207,6 +210,7 @@ Obtuve mi doctorado en [Rutgers University](https://www.rutgers.edu/) (2023, dir
 
 ## 소식
 * 2026-12-23 프리프린트 “[Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608)”를 arXiv에 공개했습니다.
+* 2026-10-02 프리프린트 “[VERSE: Verified Self-Evolving Optimizer for Agent Harnesses](https://arxiv.org/abs/2610.02616)”를 arXiv에 공개했습니다.
 * 2026-07-28 [All We Need](https://allweneed.info/)를 공개했습니다. 다양한 원본 소스에서 AI, Tech, Investment 신호를 교차 검증하는 인텔리전스 제품입니다.
 * 2026-05-16 논문 "SafeCRS: Personalized Safety Alignment for LLM-Based Conversational Recommender Systems"이 KDD 2026에 채택됨.
 * 2026-05-14 서베이 "[Agent Harness Engineering: A Survey](https://picrew.github.io/LLM-Harness/)"가 OpenReview에 공개됨.
@@ -255,6 +259,7 @@ Obtuve mi doctorado en [Rutgers University](https://www.rutgers.edu/) (2023, dir
 
 ## Noticias
 * 2026-12-23 Nuestro preprint "[Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608)" ya está disponible en arXiv.
+* 2026-10-02 Nuestro preprint "[VERSE: Verified Self-Evolving Optimizer for Agent Harnesses](https://arxiv.org/abs/2610.02616)" ya está disponible en arXiv.
 * 2026-07-28 Lanzamos [All We Need](https://allweneed.info/), un producto de inteligencia que valida señales de AI, Tech e Investment a través de diversas fuentes originales.
 * 2026-05-16 Nuestro articulo "SafeCRS: Personalized Safety Alignment for LLM-Based Conversational Recommender Systems" ha sido aceptado en KDD 2026.
 * 2026-05-14 Nuestro survey "[Agent Harness Engineering: A Survey](https://picrew.github.io/LLM-Harness/)" esta disponible en OpenReview.

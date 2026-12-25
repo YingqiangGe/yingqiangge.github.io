@@ -9,6 +9,11 @@ author_profile: true
 Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun, Zekai Wang, Yingqiang Ge.\
 [[paper](https://arxiv.org/abs/2612.39608)]
 
+**VERSE: Verified Self-Evolving Optimizer for Agent Harnesses**\
+Zekai Wang, Yingqiang Ge, Zekun Wang, Hai Wang, Yuhui Xu, Joshua Frandsen, Shancong Fu, Ashia C. Wilson, Chandan K. Reddy.\
+[[paper](https://arxiv.org/abs/2610.02616)]
+[[code](https://github.com/wzekai/VERSE)]
+
 **Agent Harness Engineering: A Survey**\
 Junjie Li, Xi Xiao, Yunbei Zhang, Chen Liu, Lin Zhao, Xiaoying Liao, Yingrui Ji, Janet Wang, Jianyang Gu, Yingqiang Ge, Weijie Xu, Xi Fang, Xiang Xu, Tianchen Zhao, Youngeun Kim, Tianyang Wang, Jihun Hamm, Smita Krishnaswamy, Jun Huan, Chandan K. Reddy.\
 [[paper](https://openreview.net/forum?id=eONq7FdiHa)]
